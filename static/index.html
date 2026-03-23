@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intelligence Briefing</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+    <header id="header">
+        <div class="header-left">
+            <span class="classification">TOP SECRET // SI // NOFORN</span>
+        </div>
+        <div class="header-center">
+            <h1>INTELLIGENCE BRIEFING</h1>
+            <div id="datetime" class="datetime"></div>
+        </div>
+        <div class="header-right">
+            <span class="status-dot"></span>
+            <span>ONLINE</span>
+        </div>
+    </header>
+
+    <div id="map"></div>
+
+    <footer id="footer">
+        <span id="coords">LAT: ---.---- | LNG: ---.----</span>
+        <span id="zoom-level">ZOOM: --</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
